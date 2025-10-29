@@ -1,0 +1,204 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+::-webkit-scrollbar{
+  display: none;
+}
+
+.main {
+  background-color: #262626;
+  padding: 30px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title{
+  color: #fff;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.overlay-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.overlay-history{
+  width: 200px;
+  background: #404040;
+  border: 1px solid #737373;
+  border-radius: 12px;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  margin-top: 30px;
+}
+
+.overlay-history h3 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.empty-msg {
+  color: #fff;
+  font-size: 15px;
+  text-align: center;
+}
+
+.overlay-item {
+  background-color: #171717;
+  padding: 10px;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.overlay-item p {
+  margin-bottom: 5px;
+}
+
+.delete-btn{
+  background-color: #171717;
+  border: 2px solid #525252;
+  color: #fff;
+  padding: 5px;
+  margin-top: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.overlay-editor {
+  width: 380px;
+  background: #404040;
+  border: 1px solid #737373;
+  border-radius: 12px;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  margin-top: 30px;
+}
+
+.overlay-editor h3 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.toggle-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.toggle-buttons button {
+  padding: 8px 18px;
+  border: 1px solid #ccc;
+  background: #f6f6f6;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.toggle-buttons button.active {
+  background: #171717;
+  color: white;
+  border-color: #525252;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.input-group input[type="text"],
+.input-group input[type="file"] {
+  width: 350px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #525252;
+  margin-bottom: 10px;
+  font-size: 14px;
+  background-color: #262626;
+  color: #fff;
+  outline: none;
+}
+
+.dimension-inputs {
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+}
+
+.alignment-section label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.alignment-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.alignment-buttons button {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+  cursor: pointer;
+  text-transform: capitalize;
+  transition: 0.3s;
+}
+
+.alignment-buttons button.active {
+  background: #171717;
+  color: white;
+  border-color: #525252;
+}
+
+.input-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.input-row label {
+  font-size: 14px;
+  color: #fff;
+}
+
+.input-row input {
+  width: 100px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.save-btn {
+  width: 100%;
+  background:#171717;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+}
